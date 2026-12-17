@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Uploads & build artifacts
+meetings-backend/uploads/
+meetings-frontend/build/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
